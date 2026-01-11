@@ -1,16 +1,7 @@
-# Skin « Début de mandat »
+# Projet — Jeu Cabinet
 
-Bienvenue dans la documentation du skin **Début de mandat**.
+Documentation générale du moteur de jeu :
+- principes communs
+- règles transversales
+- concepts partagés entre skins
 
-## Sommaire
-- [[concept]]
-- [[axes]]
-- [[economie]]
-- [[regles-du-tour]]
-- Cartes
-  - [[cartes/influence]]
-  - [[cartes/contre-coups]]
-  - [[cartes/ministere]]
-  - [[cartes/relations]]
-  - [[cartes/mesures]]
-- [[evenements]]
