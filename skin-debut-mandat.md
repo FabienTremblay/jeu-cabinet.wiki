@@ -3,18 +3,18 @@
 ## Sommaire
 
 ### Présentation
-- [[Concept du skin|docs/concept]]
-- [[Axes politiques|docs/axes]]
-- [[Économie et budget|docs/economie]]
-- [[Règles du tour|docs/regles-du-tour]]
-- [[Événements mondiaux|docs/evenements]]
+- [[Concept du skin|skin-debut-mandat-docs-concept]]
+- [[Axes politiques|skin-debut-mandat-docs-axes]]
+- [[Économie et budget|skin-debut-mandat-docs-economie]]
+- [[Règles du tour|skin-debut-mandat-docs-regles-du-tour]]
+- [[Événements mondiaux|skin-debut-mandat-docs-evenements]]
 
 ### Cartes
-- [[Cartes d’influence|docs/cartes/influence]]
-- [[Cartes de contre-coups|docs/cartes/contre-coups]]
-- [[Cartes de ministère|docs/cartes/ministere]]
-- [[Cartes de relations|docs/cartes/relations]]
-- [[Cartes de mesures|docs/cartes/mesures]]
+- [[Cartes d’influence|skin-debut-mandat-docs-cartes-influence]]
+- [[Cartes de contre-coups|skin-debut-mandat-docs-cartes-contre-coups]]
+- [[Cartes de ministère|skin-debut-mandat-docs-cartes-ministere]]
+- [[Cartes de relations|skin-debut-mandat-docs-cartes-relations]]
+- [[Cartes de mesures|skin-debut-mandat-docs-cartes-mesures]]
 ---
 
 ## Description rapide
