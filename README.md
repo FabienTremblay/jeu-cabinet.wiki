@@ -10,7 +10,8 @@ Simuler les premières décisions d’un cabinet ministériel dans un contexte i
 - événements mondiaux
 
 ## 📚 Documentation
-La documentation complète du skin est disponible dans le dossier [`/docs`](./docs).
+ La documentation détaillée du jeu est structurée par *skin*.
+- [documentation du skin "début de mandat"](skin-debut-mandat/docs/index)
 
 Commencer par :
 - [`docs/index.md`](./docs/index.md)
